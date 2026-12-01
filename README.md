@@ -15,9 +15,17 @@ test/test_clamp.c:14:1: error: test_clamp_below_range:FAIL: Expected 1 Was 0
 | `test/CMakeLists.txt` | `add_unity_test()` helper and the run-tests build step |
 | `test/support/unity_config.h` | Project-wide Unity configuration |
 | `test/support/unity_gcc_output.c` | Output filter that rewrites FAIL lines |
-| `unity/Unity/` | Vendored Unity, unmodified |
+| `unity/Unity/` | Unity, unmodified, as a git submodule |
 
 ## Build and test
+
+Unity is a git submodule. Clone with `git clone --recursive`, or run this in an existing clone:
+
+```sh
+git submodule update --init
+```
+
+Then:
 
 ```sh
 cmake -S . -B build -G Ninja
