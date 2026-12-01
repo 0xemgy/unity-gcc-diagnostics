@@ -1,5 +1,7 @@
 # Unity tests with GCC-style failure output
 
+[![Unit tests](https://github.com/0xemgy/unity-gcc-diagnostics/actions/workflows/tests.yml/badge.svg)](https://github.com/0xemgy/unity-gcc-diagnostics/actions/workflows/tests.yml)
+
 A small C project tested with [Unity](https://github.com/ThrowTheSwitch/Unity) 2.7.2. Failed assertions print as GCC diagnostics, so VS Code's CMake Tools lists them in the **Problems** view. It needs no tasks, problem matchers or settings.
 
 ```
